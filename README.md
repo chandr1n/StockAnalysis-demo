@@ -329,13 +329,6 @@ pytest -q src/tests
 
 本项目基于 MIT 许可证，详见 [LICENSE](LICENSE)。
 
-## 📬 联系方式
-
-- 邮箱：`guangxiangdebizi@gmail.com`
-- GitHub：[guangxiangdebizi](https://github.com/guangxiangdebizi)
-- LinkedIn：[Xingyu Chen](https://www.linkedin.com/in/xingyu-chen-b5b3b0313/)
-- Bilibili：[个人空间](https://space.bilibili.com/51239486)
-
 ---
 
 **TradingAgents-MCPmode** —— 让 AI 智能体团队为你的投资决策保驾护航 🚀📈
