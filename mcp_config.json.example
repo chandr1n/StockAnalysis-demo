@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "finance-mcp": {
+      "transport": "streamable_http",
+      "url": "https://dashscope.aliyuncs.com/api/v1/mcps/BailianAutoMcp/mcp",
+      "timeout": 600,
+      "headers": {
+        "Authorization": "your_dashscope_api_key",
+        "X-Tushare-Token": "您的tushare令牌"
+      }
+    }
+  }
+}

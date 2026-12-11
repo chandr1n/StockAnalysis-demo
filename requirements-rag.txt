@@ -1,0 +1,11 @@
+# RAG 历史分析检索依赖（可选）
+# 安装: pip install -r requirements-rag.txt
+#
+# 说明:
+# - pymilvus: 向量库客户端（RAG_MILVUS_URI 指向 Milvus standalone）
+# - sentence-transformers: 本地 embedding（RAG_EMBED_PROVIDER=local 时需要）
+#   会一并安装 PyTorch，体积较大；不使用 RAG 时无需安装
+-r requirements.txt
+
+pymilvus>=2.4.0
+sentence-transformers>=2.7.0
